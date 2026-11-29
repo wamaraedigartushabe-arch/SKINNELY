@@ -62,133 +62,234 @@
     </section>
 
 
-    <!-- 4. PRODUCTS SECTION -->
+<!-- 4. PRODUCTS SECTION -->
 
-    <section class="products" id="products">
+<section class="products" id="products">
 
-        <h2>Our Products</h2>
+    <h2>Our Products</h2>
 
-        <div class="product-container">
+    <!-- PRODUCT SEARCH -->
+    <div class="search-container">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search skincare products"
+        >
+    </div>
 
-            <!-- CLEANSER -->
+    <!-- PRODUCT CATEGORIES -->
+    <div class="category-filters">
 
-            <div class="product-card">
+        <button class="filter-btn active" data-category="all">
+            All Products
+        </button>
 
-                <img
-                    src="images/cleanser.jpg"
-                    alt="NIA SKIN Cleanser"
-                >
+        <button class="filter-btn" data-category="cleanser">
+            Cleansers
+        </button>
 
-                <h3>Cleanser</h3>
+        <button class="filter-btn" data-category="moisturizer">
+            Moisturizer
+        </button>
 
-                <p>
-                    Helps in removing dirt and excess oil.
-                </p>
+        <button class="filter-btn" data-category="sunscreen">
+            Sunscreen
+        </button>
 
-                <p class="price">
-                    TZS 25,000
-                </p>
+    </section>
+    <div>
+<!-- PRODUCT SORTING -->
+<div class="sort-container">
 
-                <button
-                    class="view-details"
-                    type="button"
-                    data-product="Cleanser"
-                >
-                    View Details
-                </button>
+    <label for="sortSelect">Sort Products:</label>
 
-                <button
-                    class="add-to-cart"
-                    type="button"
-                    data-product="Cleanser"
-                    data-price="25000"
-                >
-                    Add to Cart
-                </button>
+    <select id="sortSelect">
 
-            </div>
+        <option value="default">Default Order</option>
 
+        <option value="price-low">
+            Price: Low to High
+        </option>
 
-            <!-- MOISTURIZER -->
+        <option value="price-high">
+            Price: High to Low
+        </option>
 
-            <div class="product-card">
+        <option value="name">
+            Name: A to Z
+        </option>
 
-                <img
-                    src="images/moisturizer.jpg"
-                    alt="NIA SKIN Moisturizer"
-                >
+    </select>
 
-                <h3>Moisturizer</h3>
-
-                <p>
-                    Helps to keep the skin hydrated.
-                </p>
-
-                <p class="price">
-                    TZS 35,000
-                </p>
-
-                <button
-                    class="view-details"
-                    type="button"
-                    data-product="Moisturizer"
-                >
-                    View Details
-                </button>
-
-                <button
-                    class="add-to-cart"
-                    type="button"
-                    data-product="Moisturizer"
-                    data-price="35000"
-                >
-                    Add to Cart
-                </button>
-
-            </div>
+</div>
 
 
-            <!-- SUNSCREEN -->
+    <!-- PRODUCT CONTAINER -->
+    <div class="product-container">
 
-            <div class="product-card">
+        <!-- CLEANSER -->
+        <div class="product-card" data-category="cleanser">
 
-                <img
-                    src="images/sunscreen.jpg"
-                    alt="NIA SKIN Sunscreen"
-                >
+            <img src="images/cleanser.jpg" alt="NIA SKIN Cleanser">
 
-                <h3>Sunscreen</h3>
+            <h3>Cleanser</h3>
 
-                <p>
-                    Helps to protect skin from UV exposure.
-                </p>
+            <p>Helps in removing dirt and excess oil.</p>
 
-                <p class="price">
-                    TZS 30,000
-                </p>
+            <p class="price">TZS 25,000</p>
+            <p class="stock-status in-stock">
+                In Stock
+            </p>
 
-                <button
-                    class="view-details"
-                    type="button"
-                    data-product="Sunscreen"
-                >
-                    View Details
-                </button>
+            <button class="view-details" type="button"
+                data-product="Cleanser">
+                View Details
+            </button>
 
-                <button
-                    class="add-to-cart"
-                    type="button"
-                    data-product="Sunscreen"
-                    data-price="30000"
-                >
-                    Add to Cart
-                </button>
+            <button class="add-to-cart" type="button"
+                data-product="Cleanser"
+                data-price="25000"
+                data-stock="10">
+                Add to Cart
+            </button>
+            <div class="product-rating" id="rating-Cleanser">
+    <span class="average-rating">No ratings yet</span>
+    <span class="rating-count">(0 reviews)</span>
+</div>
 
-            </div>
 
         </div>
 
-    </section>
+        <!-- MOISTURIZER -->
+        <div class="product-card" data-category="moisturizer">
+
+            <img src="images/moisturizer.jpg" alt="NIA SKIN Moisturizer">
+
+            <h3>Moisturizer</h3>
+
+            <p>Helps to keep the skin hydrated.</p>
+
+            <p class="price">TZS 35,000</p>
+            <p class="stock-status in-stock"> In Stock</p>
+
+            <button class="view-details" type="button"
+                data-product="Moisturizer">
+                View Details
+            </button>
+
+            <button class="add-to-cart" type="button"
+                data-product="Moisturizer"
+                data-price="35000"
+                data-stock="10">
+                Add to Cart
+            </button>
+            <div class="product-rating" id="rating-Moisturizer">
+    <span class="average-rating">No ratings yet</span>
+    <span class="rating-count">(0 reviews)</span>
+</div>
+
+        </div>
+
+        <!-- SUNSCREEN -->
+        <div class="product-card" data-category="sunscreen">
+
+            <img src="images/sunscreen.jpg" alt="NIA SKIN Sunscreen">
+
+            <h3>Sunscreen</h3>
+
+            <p>Helps to protect skin from UV exposure.</p>
+
+            <p class="price">TZS 30,000</p>
+            <p class=" stock-status in-stock">In Stock</p>
+
+            <button class="view-details" type="button"
+                data-product="Sunscreen">
+                View Details
+            </button>
+
+            <button class="add-to-cart" type="button"
+                data-product="Sunscreen"
+                data-price="30000"
+                data-stock="10">
+                Add to Cart
+            </button>
+            <div class="product-rating" id="rating-Sunscreen">
+    <span class="average-rating">No ratings yet</span>
+    <span class="rating-count">(0 reviews)</span>
+</div>
+
+        </div>
+
+    </div>
+
+<!-- ==========================================
+     CUSTOMER REVIEWS SECTION
+========================================== -->
+
+<section class="customer-reviews" id="reviews">
+
+    <h2>Customer Reviews</h2>
+
+    <p>Share your experience with NIA SKIN products.</p>
+
+    <!-- REVIEW FORM -->
+
+    <form id="reviewForm">
+
+        <label for="reviewName">Your Name</label>
+
+        <input
+            type="text"
+            id="reviewName"
+            placeholder="Enter your name"
+            required
+        >
+
+        <label for="reviewProduct">Choose Product</label>
+
+        <select id="reviewProduct" required>
+            <option value="">Select a product</option>
+            <option value="Cleanser">Cleanser</option>
+            <option value="Moisturizer">Moisturizer</option>
+            <option value="Sunscreen">Sunscreen</option>
+        </select>
+
+        <label for="reviewRating">Your Rating</label>
+
+        <select id="reviewRating" required>
+            <option value="">Choose rating</option>
+            <option value="5">★★★★★ - Excellent</option>
+            <option value="4">★★★★ - Very Good</option>
+            <option value="3">★★★ - Good</option>
+            <option value="2">★★ - Fair</option>
+            <option value="1">★ - Poor</option>
+        </select>
+
+        <label for="reviewMessage">Your Review</label>
+
+        <textarea
+            id="reviewMessage"
+            placeholder="Write your experience..."
+            required
+        ></textarea>
+
+        <button type="submit">Submit Review</button>
+
+    </form>
+
+    <!-- DISPLAY REVIEWS -->
+
+    <div id="reviewsList">
+
+        <h3>What Our Customers Say</h3>
+
+    </div>
+
+</section>
+
+
+</section>
+
 
 
     <!-- 5. ABOUT SECTION -->
